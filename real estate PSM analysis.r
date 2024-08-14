@@ -45,8 +45,7 @@ print(paste("Standard Deviation:", sd_psm))
 print(paste("IQR:", iqr_psm))
 
 # Visualize the PSM Distribution using a Histogram
-hist(data$PSM, breaks = 50, main = "Histogram of Price per Square Metre (PSM)",
-  xlab = "Price per Square Metre", col = "blue", border = "black")
+hist(data$PSM, breaks = 50, main = "Histogram of Price per Square Metre (PSM)", xlab = "Price per Square Metre", col = "blue", border = "black")
 
 boxplot(data$PSM, main = "Boxplot of Price per Square Metre (PSM)", horizontal = TRUE)
 
